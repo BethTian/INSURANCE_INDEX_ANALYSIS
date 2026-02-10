@@ -1,0 +1,45 @@
+############################
+# Python & virtual env
+############################
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+############################
+# VS Code
+############################
+.vscode/
+*.code-workspace
+
+############################
+# Jupyter
+############################
+.ipynb_checkpoints/
+
+############################
+# OS
+############################
+.DS_Store
+
+############################
+# Data 
+############################
+
+
+Data/raw_data/
+# Data/Aggregated_data/
+
+############################
+# Temporary / outputs
+############################
+*.log
+*.tmp
+# Ignore raw and large data directories
+Data/raw_data/
+Data/raw_data/**
+
+# Ignore common big formats
+*.parquet
+*.duckdb
