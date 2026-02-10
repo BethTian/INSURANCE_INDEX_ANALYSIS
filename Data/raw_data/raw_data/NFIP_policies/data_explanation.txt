@@ -1,2 +1,0 @@
-This data is the real policy from usa. 
-The NC_NFIP_policies folder is the data only for NC. This data is extracted from the 
