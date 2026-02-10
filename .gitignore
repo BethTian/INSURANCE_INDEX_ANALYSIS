@@ -28,7 +28,7 @@ __pycache__/
 ############################
 
 
-Data/raw_data/
+# Data/raw_data/
 # Data/Aggregated_data/
 
 ############################
@@ -37,8 +37,8 @@ Data/raw_data/
 *.log
 *.tmp
 # Ignore raw and large data directories
-Data/raw_data/
-Data/raw_data/**
+# Data/raw_data/
+Data/raw_data/NFIP_policies
 
 # Ignore common big formats
 *.parquet
